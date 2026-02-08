@@ -1,0 +1,12 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "mcp": {
+        "zread": {
+            "type": "remote",
+            "url": "https://api.z.ai/api/mcp/zread/mcp",
+            "headers": {
+                "Authorization": "Bearer fd1751e7c7384b048eecffb56b5b5327.QDDy7RB8OU25EGNe"
+            }
+        }
+    }
+}
